@@ -1,0 +1,53 @@
+name: Mise à jour Galia
+
+on:
+  schedule:
+    # Toutes les 2 h, de ~6 h à ~21 h (heure de Paris). Le cron GitHub est en UTC :
+    # 5h,7h,…,19h UTC = 6h→20h en hiver, 7h→21h en été. Minute 17 pour éviter l'heure pile (files d'attente).
+    - cron: '17 5-19/2 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: galia-update
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Installer les dépendances
+        run: npm ci
+
+      - name: Installer Chromium (Playwright)
+        run: npx playwright install --with-deps chromium
+
+      - name: Lire le portail Galia
+        env:
+          GALIA_USER: ${{ secrets.GALIA_USER }}
+          GALIA_PASS: ${{ secrets.GALIA_PASS }}
+          GALIA_ICS_URL: ${{ secrets.GALIA_ICS_URL }}
+          GALIA_DATA_KEY: ${{ secrets.GALIA_DATA_KEY }}
+        run: node scrape.js
+
+      - name: Enregistrer data.json s'il a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --staged --quiet; then
+            echo "Pas de changement."
+          else
+            git commit -m "Mise à jour des données Galia"
+            git push
+          fi
