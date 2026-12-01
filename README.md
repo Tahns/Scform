@@ -77,6 +77,19 @@ Ensuite, le workflow tourne tout seul toutes les 2 h. Le bouton **Run workflow**
 
 L'app s'ouvre en plein écran, se rafraîchit à chaque ouverture (ou avec le bouton ↻) et affiche les dernières données même sans réseau.
 
+## 6. Widget (écran d'accueil et écran verrouillé)
+
+Une PWA ne peut pas avoir de widget sur iPhone. On passe donc par l'app gratuite **Scriptable** :
+
+1. Installe **Scriptable** depuis l'App Store.
+2. Sur l'iPhone, ouvre [`widget/galia-widget.js`](widget/galia-widget.js) sur GitHub, touche **Raw**, sélectionne tout et **Copie**.
+3. Dans Scriptable, touche **+**, colle le texte et touche le titre pour le renommer **Galia**. *(Si tu utilises `GALIA_DATA_KEY`, mets ton code entre les guillemets de la ligne `const CODE = ''`.)* Touche **Done**.
+4. Touche ▶︎ en bas pour vérifier : le widget doit s'afficher.
+5. Sur l'écran d'accueil, appuie longuement dans le vide, puis touche **+** (en haut à gauche) → **Scriptable** → choisis la taille **petite** ou **moyenne** → **Ajouter le widget**.
+6. Appuie longuement sur le widget, puis **Modifier le widget** → **Script** : choisis **Galia**.
+
+Le widget affiche la prochaine salle, le cours et l'heure. La taille moyenne ajoute ta moyenne et la suite de la journée. Toucher le widget ouvre l'app. Il marche aussi sur l'**écran verrouillé** : appui long sur l'écran verrouillé → **Personnaliser** → **Ajouter des widgets** → Scriptable.
+
 ---
 
 ## Bon à savoir
