@@ -1,0 +1,806 @@
+{
+  "maj": "2026-12-01T15:15:08.926Z",
+  "presence": "16h de présence Aucun retard Aucune absence",
+  "planning": [
+    {
+      "jour": "Mercredi 2 décembre 2026",
+      "date": "2026-12-02",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "12:00",
+          "duree": "04h00",
+          "matiere": "Gestion des Risques de la PME",
+          "prof": "M BORDICHINI Jean-Claude",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "13:30",
+          "fin": "15:30",
+          "duree": "02h00",
+          "matiere": "2504-2509: Eco Droit - CEJM",
+          "prof": "M DONDAINE Jérôme",
+          "salle": "02- Salle ITHAQUE"
+        },
+        {
+          "debut": "15:30",
+          "fin": "17:30",
+          "duree": "02h00",
+          "matiere": "GRCF",
+          "prof": "M DONDAINE Jérôme",
+          "salle": "05- Salle SAMOS"
+        }
+      ]
+    },
+    {
+      "jour": "Jeudi 3 décembre 2026",
+      "date": "2026-12-03",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "10:00",
+          "duree": "02h00",
+          "matiere": "Atelier Professionnel",
+          "prof": "Mme MALIET Valérie",
+          "salle": "04- Salle SYMI"
+        },
+        {
+          "debut": "10:00",
+          "fin": "12:00",
+          "duree": "02h00",
+          "matiere": "Analyse Financière",
+          "prof": "Mme DELRUE Aurélie",
+          "salle": "04- Salle SYMI"
+        },
+        {
+          "debut": "13:30",
+          "fin": "15:30",
+          "duree": "02h00",
+          "matiere": "Anglais",
+          "prof": "Mme SELLIEZ Helen",
+          "salle": "01- Salle SANTORIN"
+        },
+        {
+          "debut": "15:30",
+          "fin": "17:30",
+          "duree": "02h00",
+          "matiere": "2504-2509:C.G.E.",
+          "prof": "Mme TULLIER-MOYEN Peggy",
+          "salle": "02- Salle ITHAQUE"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "note": 13,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E4-GRCF",
+      "devoir": "Oral",
+      "date": "2026-11-26",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
+      "note": 12,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E2-LVE-Anglais",
+      "devoir": "Video",
+      "date": "2026-11-23",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
+      "note": 15,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E2-LVE-Anglais",
+      "devoir": "Oral",
+      "date": "2026-11-25",
+      "type": "Autre devoir",
+      "commentaire": ""
+    },
+    {
+      "note": 14.8,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E4-GRCF",
+      "devoir": "Cacul des coûts complets",
+      "date": "2026-11-12",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
+      "note": 16.5,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E4-GRCF",
+      "devoir": "Réclamation",
+      "date": "2026-09-08",
+      "type": "Devoir surveillé",
+      "commentaire": "Très bonne analyse des données. Les indicateurs sont justes et les graphiques sont bien construits."
+    }
+  ],
+  "cahier": [],
+  "bulletin": [
+    {
+      "periode": "SEMESTRE 3",
+      "debut": "2026-07-04",
+      "fin": "2026-12-24",
+      "actuelle": true,
+      "notes": [
+        {
+          "note": 13,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E4-GRCF",
+          "devoir": "Oral",
+          "date": "2026-11-26",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Oral",
+          "date": "2026-11-25",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 12,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Video",
+          "date": "2026-11-23",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 14.8,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF",
+          "devoir": "Cacul des coûts complets",
+          "date": "2026-11-12",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 17.9,
+          "sur": 20,
+          "coef": 0.5,
+          "matiere": "E4-GRCF",
+          "devoir": "Calcul et analyse des coûts complets",
+          "date": "2026-10-15",
+          "type": "Autre devoir",
+          "commentaire": "Les élèves ont droit au cours",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 16.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF",
+          "devoir": "Réclamation",
+          "date": "2026-09-08",
+          "type": "Devoir surveillé",
+          "commentaire": "Très bonne analyse des données. Les indicateurs sont justes et les graphiques sont bien construits.",
+          "commentaireType": "Observation",
+          "etat": ""
+        }
+      ]
+    },
+    {
+      "periode": "SEMESTRE 2",
+      "debut": "2026-02-12",
+      "fin": "2026-07-03",
+      "actuelle": false,
+      "notes": [
+        {
+          "note": 14,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF com",
+          "devoir": "Présentation E",
+          "date": "2026-07-03",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF com",
+          "devoir": "Fiche",
+          "date": "2026-07-03",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 13,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Ecrit",
+          "date": "2026-07-03",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E5-GESTION DES RISQUES",
+          "devoir": "Dossier",
+          "date": "2026-07-03",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 16,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E5-GESTION DES RISQUES",
+          "devoir": "Cas WATERAIR",
+          "date": "2026-07-03",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 3,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E5-CGRH",
+          "devoir": "BTS BLANC",
+          "date": "2026-07-03",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 7.6,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E6-SFDPME - ORGA PLANIF",
+          "devoir": "Ex",
+          "date": "2026-07-02",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 12.4,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E6-SFDPME commerc",
+          "devoir": "Ex",
+          "date": "2026-07-02",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 10.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF com",
+          "devoir": "Oral",
+          "date": "2026-06-26",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 17,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Oral",
+          "date": "2026-06-24",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 10,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Video",
+          "date": "2026-06-22",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 4,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E3-CEJM",
+          "devoir": "Exam",
+          "date": "2026-06-22",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 6,
+          "sur": 20,
+          "coef": 4,
+          "matiere": "E1-CGE",
+          "devoir": "BTS blanc 2",
+          "date": "2026-06-17",
+          "type": "Devoir surveillé",
+          "commentaire": "Arts & protestation : la 2ème guerre mondiale",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 14,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Price INcrease",
+          "date": "2026-06-03",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 11,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "TH5 INTERRO",
+          "date": "2026-06-01",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 16,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E6-SFDPME - ORGA PLANIF",
+          "devoir": "Chap 12",
+          "date": "2026-05-28",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 12.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E1-CGE",
+          "devoir": "Les arts pour dénoncer",
+          "date": "2026-04-09",
+          "type": "Autre devoir",
+          "commentaire": "Les arts pour dénoncer la seconde guerre mondiale",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": null,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E1-CGE",
+          "devoir": "Journal 14-18",
+          "date": "2026-03-25",
+          "type": "Autre devoir",
+          "commentaire": "Journal \"Les gueules cassées\"",
+          "commentaireType": "Remarque",
+          "etat": "Absence justifiée",
+          "noteTexte": "Absence justifiée"
+        },
+        {
+          "note": 19,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Fairy Tale",
+          "date": "2026-03-19",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 10,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Logo",
+          "date": "2026-03-19",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 13,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "FRAC",
+          "date": "2026-03-11",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 8,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "TH3 INTERRO",
+          "date": "2026-03-07",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E6-SFDPME - ORGA PLANIF",
+          "devoir": "PERT",
+          "date": "2026-02-26",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        }
+      ]
+    },
+    {
+      "periode": "SEMESTRE 1",
+      "debut": "2025-09-03",
+      "fin": "2026-02-11",
+      "actuelle": false,
+      "notes": [
+        {
+          "note": 20,
+          "sur": 20,
+          "coef": 3,
+          "matiere": "Atelier pro - Bureautique",
+          "devoir": "Partiel 1",
+          "date": "2026-02-04",
+          "type": "Partiel",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E4-Communication",
+          "devoir": "Ex com écrite",
+          "date": "2026-02-04",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 12.5,
+          "sur": 20,
+          "coef": 3,
+          "matiere": "E3-CEJM",
+          "devoir": "EDC",
+          "date": "2026-01-31",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 13.5,
+          "sur": 20,
+          "coef": 3,
+          "matiere": "E4-GRCF",
+          "devoir": "Oral",
+          "date": "2026-01-30",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 7,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Ecrit",
+          "date": "2026-01-30",
+          "type": "Partiel",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 9,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-Communication",
+          "devoir": "Oral blanc",
+          "date": "2026-01-29",
+          "type": "Partiel",
+          "commentaire": "Oraux blancs du 29/01 Observation : Mise en situation bien réalisée avec de l'écoute, de l'empathie et un sens de l'adaptabilité. Il peut y avoir plus de reformulations. En revanche l'analyse est trop superficielle et manque de vocabulaire professionnel. Cours à revoir/reprendre.",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 5.5,
+          "sur": 20,
+          "coef": 3,
+          "matiere": "E1-CGE",
+          "devoir": "BTS blanc 1",
+          "date": "2026-01-27",
+          "type": "Devoir surveillé",
+          "commentaire": "BTS blanc n°1 \"La chanson engagée\"",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Oral",
+          "date": "2026-01-27",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 9.5,
+          "sur": 20,
+          "coef": 3,
+          "matiere": "E3-CEJM",
+          "devoir": "Partiel EJ",
+          "date": "2026-01-26",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 11,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF",
+          "devoir": "Eval 1",
+          "date": "2026-01-21",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": null,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Milk Delivery",
+          "date": "2026-01-12",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": "Non saisie",
+          "noteTexte": "Non saisie"
+        },
+        {
+          "note": 7.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-Communication",
+          "devoir": "Com orale",
+          "date": "2026-01-07",
+          "type": "Devoir surveillé",
+          "commentaire": "Argumentation et gestion des conflits Observation : Tu es intelligent et répond avec bon sens! Il manque les connaissances du cours! Il faut te mettre au travail.",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 10,
+          "sur": 20,
+          "coef": 0.5,
+          "matiere": "E4-GRCF",
+          "devoir": "Appel d'offres",
+          "date": "2025-12-17",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": null,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "Atelier pro - Bureautique",
+          "devoir": "IE 2",
+          "date": "2025-12-17",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": "Absence justifiée",
+          "noteTexte": "Absence justifiée"
+        },
+        {
+          "note": 16,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-Communication",
+          "devoir": "Chap 7",
+          "date": "2025-12-10",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": null,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "INNOVATIO",
+          "date": "2025-12-04",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": "Absence justifiée",
+          "noteTexte": "Absence justifiée"
+        },
+        {
+          "note": 9,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E1-CGE",
+          "devoir": "Exposé",
+          "date": "2025-11-20",
+          "type": "Devoir surveillé",
+          "commentaire": "Exposé \"La chanson engagée\"",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 18,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "Atelier pro - Bureautique",
+          "devoir": "IE 1",
+          "date": "2025-11-19",
+          "type": "Devoir surveillé",
+          "commentaire": "Excel",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 8.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "Eval1",
+          "date": "2025-11-12",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 12.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-Communication",
+          "devoir": "Rapport",
+          "date": "2025-11-06",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "INTERRO CHAP1",
+          "date": "2025-10-30",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 14,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-Communication",
+          "devoir": "Connaissances et cas",
+          "date": "2025-10-08",
+          "type": "Devoir surveillé",
+          "commentaire": "Bon devoir, quelques questions qui n'ont pas été bien comprises",
+          "commentaireType": "Observation",
+          "etat": ""
+        },
+        {
+          "note": 14,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "First Letter",
+          "date": "2025-10-06",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Company Presentation",
+          "date": "2025-09-25",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": null,
+          "sur": 20,
+          "coef": 0.5,
+          "matiere": "E1-CGE",
+          "devoir": "Eval 1",
+          "date": "2025-09-25",
+          "type": "Devoir surveillé",
+          "commentaire": "Evaluation diagnostique",
+          "commentaireType": "Remarque",
+          "etat": "Absence justifiée",
+          "noteTexte": "Absence justifiée"
+        }
+      ]
+    }
+  ]
+}
