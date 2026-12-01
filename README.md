@@ -55,7 +55,7 @@ Dans le dépôt : **Settings** → **Secrets and variables** → **Actions** →
 - **Source** : *Deploy from a branch*
 - **Branch** : `main`, dossier `/ (root)`, puis **Save**
 
-Après une minute environ, l'adresse de ton app s'affiche en haut de la page. Pour ce dépôt, c'est **https://tahns.github.io/scform/**.
+Après une minute environ, l'adresse de ton app s'affiche en haut de la page. Pour ce dépôt, c'est **https://tahns.github.io/Scform/**. Attention au **S majuscule** : l'adresse respecte les majuscules du nom du dépôt.
 
 ## 4. Lancer le workflow une première fois
 

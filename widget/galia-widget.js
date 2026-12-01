@@ -4,8 +4,9 @@
 //
 // Si tu as activé GALIA_DATA_KEY (données chiffrées), mets ton code ci-dessous.
 
-const URL_DATA = 'https://tahns.github.io/scform/data.json';
-const URL_APP = 'https://tahns.github.io/scform/';
+// ⚠️ Respecte les majuscules : c'est le nom exact du dépôt GitHub (ici « Scform »).
+const URL_APP = 'https://tahns.github.io/Scform/';
+const URL_DATA = URL_APP + 'data.json';
 const CODE = ''; // ← ton GALIA_DATA_KEY si tu l'utilises, sinon laisse vide
 
 // ---------- Couleurs ----------
@@ -19,14 +20,21 @@ async function loadData() {
   const fm = FileManager.local();
   const cache = fm.joinPath(fm.cacheDirectory(), 'galia-data.json');
   let raw;
+  let erreur = null;
   try {
     const req = new Request(URL_DATA + '?t=' + Date.now());
     req.timeoutInterval = 15;
-    raw = await req.loadJSON();
+    const body = await req.loadString();
+    const code = req.response && req.response.statusCode;
+    if (code && code !== 200) throw new Error(code === 404 ? 'Site introuvable (404) : vérifie URL_APP et GitHub Pages' : `Erreur HTTP ${code}`);
+    raw = JSON.parse(body);
     fm.writeString(cache, JSON.stringify(raw));
   } catch (e) {
+    erreur = e;
+  }
+  if (!raw) {
     if (fm.fileExists(cache)) raw = JSON.parse(fm.readString(cache)); // hors ligne : dernière version connue
-    else throw new Error('Pas de connexion');
+    else throw new Error(erreur && /404|HTTP/.test(erreur.message) ? erreur.message : 'Pas de connexion internet');
   }
   if (raw.enc) raw = await decrypt(raw);
   return raw;
