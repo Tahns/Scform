@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-01T15:15:08.926Z",
+  "maj": "2026-12-01T15:21:18.734Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -801,6 +801,184 @@
           "noteTexte": "Absence justifiée"
         }
       ]
+    }
+  ],
+  "agenda": [
+    {
+      "debut": "2026-12-02T07:00:00Z",
+      "fin": "2026-12-02T11:00:00Z",
+      "matiere": "Gestion des Risques de la PME",
+      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
+      "salle": "05- Salle SAMOS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-02T12:30:00Z",
+      "fin": "2026-12-02T14:30:00Z",
+      "matiere": "2504-2509: Eco Droit - CEJM",
+      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
+      "salle": "02- Salle ITHAQUE",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-02T14:30:00Z",
+      "fin": "2026-12-02T16:30:00Z",
+      "matiere": "Gestion des Relations Clients et Fournisseurs",
+      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
+      "salle": "05- Salle SAMOS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-03T07:00:00Z",
+      "fin": "2026-12-03T09:00:00Z",
+      "matiere": "Atelier Professionnel",
+      "titre": "BTS Gestion de la PME - Atelier Professionnel",
+      "salle": "04- Salle SYMI",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-03T09:00:00Z",
+      "fin": "2026-12-03T11:00:00Z",
+      "matiere": "SFDPME Analyse Financière",
+      "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
+      "salle": "04- Salle SYMI",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-03T12:30:00Z",
+      "fin": "2026-12-03T14:30:00Z",
+      "matiere": "Anglais",
+      "titre": "BTS Gestion de la PME - Anglais",
+      "salle": "01- Salle SANTORIN",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-03T14:30:00Z",
+      "fin": "2026-12-03T16:30:00Z",
+      "matiere": "2504-2509: Culture Générale et Expression Ecrite",
+      "titre": "BTS Gestion de la PME - 2504-2509: Culture Générale et Expression Ecrite",
+      "salle": "02- Salle ITHAQUE",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-09T07:00:00Z",
+      "fin": "2026-12-09T09:00:00Z",
+      "matiere": "Gestion des Relations Clients et Fournisseurs",
+      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
+      "salle": "05- Salle SAMOS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-09T09:00:00Z",
+      "fin": "2026-12-09T11:00:00Z",
+      "matiere": "2504-2509: Eco Droit - CEJM",
+      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
+      "salle": "09- Salle SKYROS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-09T12:30:00Z",
+      "fin": "2026-12-09T16:30:00Z",
+      "matiere": "Gestion des Risques de la PME",
+      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
+      "salle": "05- Salle SAMOS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-10T07:00:00Z",
+      "fin": "2026-12-10T09:00:00Z",
+      "matiere": "Anglais",
+      "titre": "BTS Gestion de la PME - Anglais",
+      "salle": "01- Salle SANTORIN",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-10T09:00:00Z",
+      "fin": "2026-12-10T11:00:00Z",
+      "matiere": "A1-Système d'Information",
+      "titre": "BTS Gestion de la PME - A1-Système d'Information",
+      "salle": "01- Salle SANTORIN",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-10T12:30:00Z",
+      "fin": "2026-12-10T14:30:00Z",
+      "matiere": "SFDPME Analyse Financière",
+      "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
+      "salle": "01- Salle SANTORIN",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-10T14:30:00Z",
+      "fin": "2026-12-10T16:30:00Z",
+      "matiere": "A1-Système d'Information",
+      "titre": "BTS Gestion de la PME - A1-Système d'Information",
+      "salle": "01- Salle SANTORIN",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-16T07:00:00Z",
+      "fin": "2026-12-16T09:00:00Z",
+      "matiere": "Atelier Professionnel",
+      "titre": "BTS Gestion de la PME - Atelier Professionnel",
+      "salle": "04- Salle SYMI",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-16T09:00:00Z",
+      "fin": "2026-12-16T11:00:00Z",
+      "matiere": "2504-2509: Eco Droit - CEJM",
+      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
+      "salle": "08- Salle HYDRA",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-16T12:30:00Z",
+      "fin": "2026-12-16T14:30:00Z",
+      "matiere": "Gestion des Relations Clients et Fournisseurs",
+      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
+      "salle": "05- Salle SAMOS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-16T14:30:00Z",
+      "fin": "2026-12-16T16:30:00Z",
+      "matiere": "2504-2509:CEJM - Management",
+      "titre": "BTS Gestion de la PME - 2504-2509:CEJM - Management",
+      "salle": "02- Salle ITHAQUE",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-17T07:00:00Z",
+      "fin": "2026-12-17T09:00:00Z",
+      "matiere": "Gestion des Risques de la PME",
+      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
+      "salle": "04- Salle SYMI",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-17T09:00:00Z",
+      "fin": "2026-12-17T11:00:00Z",
+      "matiere": "Atelier Professionnel",
+      "titre": "BTS Gestion de la PME - Atelier Professionnel",
+      "salle": "04- Salle SYMI",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-17T12:30:00Z",
+      "fin": "2026-12-17T14:30:00Z",
+      "matiere": "Gestion des Risques de la PME",
+      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
+      "salle": "05- Salle SAMOS",
+      "description": ""
+    },
+    {
+      "debut": "2026-12-17T14:30:00Z",
+      "fin": "2026-12-17T16:30:00Z",
+      "matiere": "Anglais",
+      "titre": "BTS Gestion de la PME - Anglais",
+      "salle": "05- Salle SAMOS",
+      "description": ""
     }
   ]
 }
