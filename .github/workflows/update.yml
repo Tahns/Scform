@@ -4,6 +4,8 @@ on:
   schedule:
     # Toutes les 2 h, de ~6 h à ~21 h (heure de Paris). Le cron GitHub est en UTC :
     # 5h,7h,…,19h UTC = 6h→20h en hiver, 7h→21h en été. Minute 17 pour éviter l'heure pile (files d'attente).
+    # Si les passages automatiques s'arrêtent (par ex. après un renommage de branche), modifier ce fichier
+    # sur la branche par défaut suffit à ce que GitHub réenregistre la planification.
     - cron: '17 5-19/2 * * *'
   workflow_dispatch: {}
 
