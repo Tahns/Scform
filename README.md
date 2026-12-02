@@ -77,6 +77,19 @@ Ensuite, le workflow tourne tout seul toutes les 2 h. Le bouton **Run workflow**
 
 L'app s'ouvre en plein écran, se rafraîchit à chaque ouverture (ou avec le bouton ↻) et affiche les dernières données même sans réseau.
 
+## Bouton ↻ : actualisation instantanée (facultatif)
+
+Sans réglage, ↻ recharge seulement les données déjà récupérées par le robot (toutes les 2 h). Pour que ↻ **relise le portail tout de suite** :
+
+1. Sur github.com : photo de profil → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+2. Nom : *Galia app*. Choisis l'expiration la plus longue possible.
+3. **Repository access** : *Only select repositories* → ce dépôt.
+4. **Permissions** → **Actions** : *Read and write*. Ne coche rien d'autre.
+5. Touche **Generate token** et copie la clé.
+6. Dans l'app installée sur l'iPhone, touche **⚙︎** en haut, colle la clé, puis touche **Enregistrer**.
+
+La clé reste uniquement sur ce téléphone et n'est jamais publiée. Elle permet seulement de lancer le robot de ce dépôt. Ensuite, ↻ (ou tirer l'écran vers le bas) lance le robot et affiche les nouvelles données au bout d'environ 1 minute. Quand la clé expire, l'app le dit : il suffit d'en créer une nouvelle.
+
 ## 6. Widget (écran d'accueil et écran verrouillé)
 
 Une PWA ne peut pas avoir de widget sur iPhone. On passe donc par l'app gratuite **Scriptable** :

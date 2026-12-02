@@ -129,6 +129,21 @@ nav button[aria-selected="true"] { color: var(--accent); }
 nav .dot { position: absolute; top: 6px; left: calc(50% + 8px); min-width: 16px; height: 16px; border-radius: 9px;
   background: var(--bad); color: #fff; font-size: 10px; line-height: 16px; padding: 0 4px; }
 
+#gear { border: 0; background: none; color: var(--muted); width: 34px; height: 38px; font-size: 20px; cursor: pointer; }
+#toast { position: fixed; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  background: var(--text); color: var(--bg); border-radius: 14px; padding: 10px 14px; font-size: 14px; font-weight: 600;
+  max-width: calc(100% - 32px); width: max-content; z-index: 20; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+#toast a { color: inherit; }
+dialog { border: 0; border-radius: 20px; padding: 0; width: min(560px, calc(100% - 24px)); background: var(--card); color: var(--text); }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+.sheet { padding: 18px 18px 20px; }
+.sheet h3 { margin: 0 0 6px; font-size: 20px; }
+.sheet ol { padding-left: 20px; margin: 10px 0; font-size: 14px; line-height: 1.5; }
+.sheet input { width: 100%; font: inherit; font-size: 15px; padding: 11px 12px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--text); margin: 6px 0 10px; }
+.btns { display: flex; gap: 8px; }
+.btns button { flex: 1; border: 0; border-radius: 12px; padding: 12px; font-weight: 650; cursor: pointer; background: var(--soft); color: var(--accent); }
+.btns button.primary { background: var(--accent); color: #fff; }
 #lock { max-width: 360px; margin: 18vh auto 0; padding: 0 24px; text-align: center; }
 #lock input { width: 100%; font-size: 18px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line);
   background: var(--card); color: var(--text); margin: 14px 0 10px; text-align: center; }
@@ -138,7 +153,22 @@ nav .dot { position: absolute; top: 6px; left: calc(50% + 8px); min-width: 16px;
 </style>
 </head>
 <body>
-<header><h1 id="h1">Aujourd'hui</h1><button id="refresh" aria-label="Actualiser">↻</button></header>
+<header><h1 id="h1">Aujourd'hui</h1><button id="gear" aria-label="Réglages">⚙︎</button><button id="refresh" aria-label="Actualiser">↻</button></header>
+<div id="toast" role="status" hidden></div>
+<dialog id="settings"><form method="dialog" class="sheet" id="setform">
+  <h3>Actualisation instantanée</h3>
+  <p class="meta">Pour que ↻ relise vraiment le portail (et pas seulement les données déjà récupérées), l'app doit pouvoir lancer le robot GitHub. Il lui faut une clé GitHub qui reste <b>uniquement sur ce téléphone</b> et qui ne peut que lancer le robot de ce dépôt.</p>
+  <ol>
+    <li>Sur github.com : photo de profil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+    <li>Nom : <i>Galia app</i>. Expiration : la plus longue possible.</li>
+    <li><b>Repository access</b> : <i>Only select repositories</i> → <b id="reponame">ce dépôt</b>.</li>
+    <li><b>Permissions</b> → <b>Actions</b> : <i>Read and write</i>. Rien d'autre.</li>
+    <li><b>Generate token</b>, copie-le et colle-le ci-dessous.</li>
+  </ol>
+  <input id="tok" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
+  <div class="err" id="toktxt"></div>
+  <div class="btns"><button value="cancel" formnovalidate>Fermer</button><button type="button" id="tokdel">Supprimer</button><button type="button" class="primary" id="toksave">Enregistrer</button></div>
+</form></dialog>
 <div class="sub" id="sub"></div>
 <div id="ptr" aria-hidden="true">↻</div>
 <main id="main"><div class="empty">Chargement…</div></main>
@@ -213,20 +243,28 @@ async function decrypt(env, pass) {
   return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(env.iv) }, key, b64(env.ct))));
 }
 
+// Applique un data.json brut (chiffré ou non). Renvoie false si l'écran de code s'affiche.
+async function apply(raw) {
+  if (raw.enc) {
+    const code = store.get('code');
+    if (!code) { lock(true); return false; }
+    try { data = await decrypt(raw, code); } catch { store.del('code'); lock(true, 'Code incorrect.'); return false; }
+  } else data = raw;
+  initSeen();
+  render();
+  return true;
+}
+
 async function load() {
   $('#refresh').classList.add('spin');
   try {
     const res = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const raw = await res.json();
-    if (raw.enc) {
-      const code = store.get('code');
-      if (!code) return lock(true);
-      try { data = await decrypt(raw, code); } catch { store.del('code'); return lock(true, 'Code incorrect.'); }
-    } else data = raw;
     offline = res.headers.get('x-offline') === '1';
-    initSeen();
-    render();
+    // Ne remplace pas des données plus récentes (ex. juste après une actualisation instantanée)
+    if (data && raw.maj && data.maj && raw.maj < data.maj) { render(); loadRun(); return; }
+    if (!(await apply(raw))) return;
     loadRun();
   } catch (e) {
     offline = true;
@@ -458,7 +496,99 @@ $('#main').addEventListener('click', (e) => {
   const g = e.target.closest('[data-go]'); if (g) return go(g.dataset.go);
   const c = e.target.closest('[data-per]'); if (c) { periodeSel = c.dataset.per; render(); }
 });
-$('#refresh').addEventListener('click', () => { runAt = 0; load(); });
+// ---------- Actualisation instantanée : lance le robot GitHub puis récupère data.json frais ----------
+const TOKEN_KEY = 'ghtoken';
+let toastTimer = null;
+function toast(html, ms = 0) {
+  clearTimeout(toastTimer);
+  $('#toast').innerHTML = html; $('#toast').hidden = !html;
+  if (ms) toastTimer = setTimeout(() => { $('#toast').hidden = true; }, ms);
+}
+async function gh(path, opt = {}) {
+  const res = await fetch(`https://api.github.com/repos/${GH.o}/${GH.r}${path}`, {
+    ...opt, cache: 'no-store',
+    headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${store.get(TOKEN_KEY)}`, ...(opt.headers || {}) },
+  });
+  if (res.status === 401) throw new Error('clé GitHub invalide ou expirée (⚙︎ pour la changer)');
+  if (res.status === 403 || res.status === 404) throw new Error('la clé GitHub n\'a pas le droit « Actions : Read and write » sur ce dépôt (⚙︎)');
+  if (!res.ok && res.status !== 204) throw new Error('GitHub HTTP ' + res.status);
+  return res;
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let busy = false;
+
+async function refreshNow() {
+  if (busy) return;
+  runAt = 0;
+  if (!GH || !store.get(TOKEN_KEY)) {
+    await load();
+    if (GH) toast('Données rechargées. Pour relire le portail à la demande, active l\'actualisation instantanée dans ⚙︎.', 5000);
+    return;
+  }
+  busy = true;
+  $('#refresh').classList.add('spin');
+  const t0 = Date.now();
+  try {
+    const branch = (await (await gh('')).json()).default_branch || 'main';
+    toast('🤖 Lancement du robot…');
+    await gh('/actions/workflows/update.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: branch }) });
+    let w = null;
+    while (Date.now() - t0 < 5 * 60000) {
+      await sleep(5000);
+      const runs = (await (await gh('/actions/workflows/update.yml/runs?event=workflow_dispatch&per_page=3')).json()).workflow_runs || [];
+      w = runs.find((r) => new Date(r.created_at) >= t0 - 15000) || null;
+      const s = Math.round((Date.now() - t0) / 1000);
+      if (w && w.status === 'completed') break;
+      toast(`🤖 Lecture du portail… ${s} s <small style="opacity:.7">(environ 1 min)</small>`);
+    }
+    if (!w || w.status !== 'completed') throw new Error('le robot met trop de temps, réessaie dans quelques minutes');
+    if (w.conclusion !== 'success') {
+      toast(`⚠️ Le robot a échoué. <a href="${esc(w.html_url)}">Voir l'erreur</a>`, 10000);
+      return;
+    }
+    // data.json frais directement depuis le dépôt (GitHub Pages met ~1 min de plus à se mettre à jour)
+    const res = await gh(`/contents/data.json?ref=${encodeURIComponent(branch)}`, { headers: { Accept: 'application/vnd.github.raw+json' } });
+    offline = false;
+    if (await apply(await res.json())) toast('✓ À jour avec le portail', 2500);
+    loadRun();
+  } catch (e) {
+    toast('⚠️ ' + esc(e.message), 8000);
+    load();
+  } finally {
+    busy = false;
+    $('#refresh').classList.remove('spin');
+  }
+}
+$('#refresh').addEventListener('click', refreshNow);
+
+// Réglages : clé GitHub (stockée seulement sur cet appareil)
+$('#gear').hidden = !GH;
+$('#gear').addEventListener('click', () => {
+  $('#reponame').textContent = GH ? `${GH.o}/${GH.r}` : 'ce dépôt';
+  $('#tok').value = '';
+  $('#toktxt').textContent = store.get(TOKEN_KEY) ? '✓ Une clé est enregistrée sur ce téléphone.' : '';
+  $('#toktxt').className = store.get(TOKEN_KEY) ? 'ok' : 'err';
+  $('#settings').showModal();
+});
+$('#toksave').addEventListener('click', async () => {
+  const v = $('#tok').value.trim();
+  if (!v) return;
+  const old = store.get(TOKEN_KEY);
+  store.set(TOKEN_KEY, v);
+  $('#toktxt').className = 'meta'; $('#toktxt').textContent = 'Vérification…';
+  try {
+    await gh('/actions/workflows/update.yml/runs?per_page=1');
+    $('#toktxt').className = 'ok'; $('#toktxt').textContent = '✓ Clé enregistrée. Le bouton ↻ relit maintenant le portail.';
+    setTimeout(() => $('#settings').close(), 1200);
+  } catch (e) {
+    if (old) store.set(TOKEN_KEY, old); else store.del(TOKEN_KEY);
+    $('#toktxt').className = 'err'; $('#toktxt').textContent = 'Clé refusée : ' + e.message;
+  }
+});
+$('#tokdel').addEventListener('click', () => {
+  store.del(TOKEN_KEY);
+  $('#toktxt').className = 'meta'; $('#toktxt').textContent = 'Clé supprimée de ce téléphone.';
+});
 
 // Tirer vers le bas pour actualiser (l'app en plein écran n'a pas ce geste nativement)
 let y0 = null;
@@ -466,8 +596,8 @@ addEventListener('touchstart', (e) => { y0 = window.scrollY <= 0 ? e.touches[0].
 addEventListener('touchmove', (e) => { if (y0 != null) $('#ptr').classList.toggle('show', e.touches[0].clientY - y0 > 70); }, { passive: true });
 addEventListener('touchend', async () => {
   if (y0 != null && $('#ptr').classList.contains('show')) {
-    $('#ptr').classList.add('spin'); runAt = 0;
-    await load();
+    $('#ptr').classList.add('spin');
+    await refreshNow();
     $('#ptr').classList.remove('spin', 'show');
   }
   y0 = null;
