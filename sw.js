@@ -1,5 +1,5 @@
 // Service worker : app utilisable hors ligne (dernières données connues).
-const CACHE = 'galia-v1';
+const CACHE = 'galia-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -23,5 +23,11 @@ self.addEventListener('fetch', (e) => {
       caches.open(CACHE).then((c) => c.put(key, copy));
     }
     return res;
-  }).catch(() => caches.match(key).then((r) => r || caches.match('index.html'))));
+  }).catch(() => caches.match(key).then((r) => {
+    if (!r) return caches.match('index.html');
+    // Signale à l'app qu'elle affiche des données hors ligne
+    const h = new Headers(r.headers);
+    h.set('x-offline', '1');
+    return new Response(r.body, { status: r.status, headers: h });
+  })));
 });
