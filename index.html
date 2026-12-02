@@ -388,7 +388,7 @@ function hero(all) {
   const prog = cur ? `<div class="prog"><i style="width:${Math.round(100 * (now - s.start) / (s.end - s.start))}%"></i></div>` : '';
   return `<div class="hero">
     <div class="k">${label}</div>
-    <div class="salle">${esc(r.nom || 'Salle ?')}${r.num ? `<small>salle ${esc(r.num)}</small>` : ''}</div>
+    <div class="salle">${esc(r.nom || 'Salle ?')}</div>
     <div class="mat">${esc(s.matiere)}</div>
     ${s.prof ? `<div style="opacity:.85">${esc(s.prof)}</div>` : ''}
     <div class="when">${pills.map((p) => `<span class="pill">${esc(p)}</span>`).join('')}</div>${prog}</div>`;
