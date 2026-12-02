@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-01T15:21:18.734Z",
+  "maj": "2026-12-02T07:33:17.319Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -73,6 +73,36 @@
   ],
   "notes": [
     {
+      "note": 16,
+      "sur": 20,
+      "coef": 3,
+      "matiere": "E51-GESTION DES RISQUES",
+      "devoir": "Oral",
+      "date": "2026-12-02",
+      "type": "Autre devoir",
+      "commentaire": ""
+    },
+    {
+      "note": 9,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E51-GESTION DES RISQUES",
+      "devoir": "Cas Moulin",
+      "date": "2026-12-02",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
+      "note": 16.5,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E51-GESTION DES RISQUES",
+      "devoir": "GDR Dossier 1",
+      "date": "2026-09-30",
+      "type": "Devoir maison",
+      "commentaire": ""
+    },
+    {
       "note": 13,
       "sur": 20,
       "coef": 2,
@@ -91,36 +121,6 @@
       "date": "2026-11-23",
       "type": "Devoir surveillé",
       "commentaire": ""
-    },
-    {
-      "note": 15,
-      "sur": 20,
-      "coef": 2,
-      "matiere": "E2-LVE-Anglais",
-      "devoir": "Oral",
-      "date": "2026-11-25",
-      "type": "Autre devoir",
-      "commentaire": ""
-    },
-    {
-      "note": 14.8,
-      "sur": 20,
-      "coef": 1,
-      "matiere": "E4-GRCF",
-      "devoir": "Cacul des coûts complets",
-      "date": "2026-11-12",
-      "type": "Devoir surveillé",
-      "commentaire": ""
-    },
-    {
-      "note": 16.5,
-      "sur": 20,
-      "coef": 1,
-      "matiere": "E4-GRCF",
-      "devoir": "Réclamation",
-      "date": "2026-09-08",
-      "type": "Devoir surveillé",
-      "commentaire": "Très bonne analyse des données. Les indicateurs sont justes et les graphiques sont bien construits."
     }
   ],
   "cahier": [],
@@ -131,6 +131,30 @@
       "fin": "2026-12-24",
       "actuelle": true,
       "notes": [
+        {
+          "note": 9,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E51-GESTION DES RISQUES",
+          "devoir": "Cas Moulin",
+          "date": "2026-12-02",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 16,
+          "sur": 20,
+          "coef": 3,
+          "matiere": "E51-GESTION DES RISQUES",
+          "devoir": "Oral",
+          "date": "2026-12-02",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
         {
           "note": 13,
           "sur": 20,
@@ -189,6 +213,18 @@
           "type": "Autre devoir",
           "commentaire": "Les élèves ont droit au cours",
           "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 16.5,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E51-GESTION DES RISQUES",
+          "devoir": "GDR Dossier 1",
+          "date": "2026-09-30",
+          "type": "Devoir maison",
+          "commentaire": "",
+          "commentaireType": "",
           "etat": ""
         },
         {
