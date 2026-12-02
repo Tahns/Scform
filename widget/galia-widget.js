@@ -189,7 +189,6 @@ async function build() {
     txt(col, cur ? 'EN COURS' : 'PROCHAIN COURS', 11, 'semibold', C.faint);
     col.addSpacer(2);
     txt(col, r.nom || 'Salle ?', family === 'small' ? 30 : 34, 'heavy', C.text);
-    if (r.num) txt(col, `salle ${r.num}`, 12, 'semibold', C.soft);
     col.addSpacer(4);
     txt(col, s.matiere, 14, 'semibold', C.text, 2);
     col.addSpacer(4);
@@ -209,7 +208,10 @@ async function build() {
     const ensuite = s ? all.filter((x) => x.start >= s.end && dayKey(x.start) === dayKey(s.start)).slice(0, family === 'large' ? 6 : 2) : [];
     if (ensuite.length) {
       txt(right, 'ENSUITE', 11, 'semibold', C.faint);
-      for (const e of ensuite) txt(right, `${hm(e.start)} ${salle(e.salle).nom}`, 12, 'semibold', C.soft);
+      for (const e of ensuite) {
+        txt(right, `${hm(e.start)} ${salle(e.salle).nom}`, 12, 'semibold', C.soft);
+        txt(right, e.matiere, 11, 'regular', C.faint, 1);
+      }
     }
   }
 
