@@ -1,37 +1,7 @@
 {
-  "maj": "2026-12-02T07:33:17.319Z",
+  "maj": "2026-12-03T15:54:00.765Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
-    {
-      "jour": "Mercredi 2 décembre 2026",
-      "date": "2026-12-02",
-      "seances": [
-        {
-          "debut": "08:00",
-          "fin": "12:00",
-          "duree": "04h00",
-          "matiere": "Gestion des Risques de la PME",
-          "prof": "M BORDICHINI Jean-Claude",
-          "salle": "05- Salle SAMOS"
-        },
-        {
-          "debut": "13:30",
-          "fin": "15:30",
-          "duree": "02h00",
-          "matiere": "2504-2509: Eco Droit - CEJM",
-          "prof": "M DONDAINE Jérôme",
-          "salle": "02- Salle ITHAQUE"
-        },
-        {
-          "debut": "15:30",
-          "fin": "17:30",
-          "duree": "02h00",
-          "matiere": "GRCF",
-          "prof": "M DONDAINE Jérôme",
-          "salle": "05- Salle SAMOS"
-        }
-      ]
-    },
     {
       "jour": "Jeudi 3 décembre 2026",
       "date": "2026-12-03",
@@ -66,7 +36,37 @@
           "duree": "02h00",
           "matiere": "2504-2509:C.G.E.",
           "prof": "Mme TULLIER-MOYEN Peggy",
-          "salle": "02- Salle ITHAQUE"
+          "salle": "09- Salle SKYROS"
+        }
+      ]
+    },
+    {
+      "jour": "Mercredi 9 décembre 2026",
+      "date": "2026-12-09",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "10:00",
+          "duree": "02h00",
+          "matiere": "GRCF",
+          "prof": "M DONDAINE Jérôme",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "10:00",
+          "fin": "12:00",
+          "duree": "02h00",
+          "matiere": "2504-2509: Eco Droit - CEJM",
+          "prof": "M DONDAINE Jérôme",
+          "salle": "09- Salle SKYROS"
+        },
+        {
+          "debut": "13:30",
+          "fin": "17:30",
+          "duree": "04h00",
+          "matiere": "Gestion des Risques de la PME",
+          "prof": "M BORDICHINI Jean-Claude",
+          "salle": "05- Salle SAMOS"
         }
       ]
     }
@@ -841,30 +841,6 @@
   ],
   "agenda": [
     {
-      "debut": "2026-12-02T07:00:00Z",
-      "fin": "2026-12-02T11:00:00Z",
-      "matiere": "Gestion des Risques de la PME",
-      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
-      "salle": "05- Salle SAMOS",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-02T12:30:00Z",
-      "fin": "2026-12-02T14:30:00Z",
-      "matiere": "2504-2509: Eco Droit - CEJM",
-      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
-      "salle": "02- Salle ITHAQUE",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-02T14:30:00Z",
-      "fin": "2026-12-02T16:30:00Z",
-      "matiere": "Gestion des Relations Clients et Fournisseurs",
-      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
-      "salle": "05- Salle SAMOS",
-      "description": ""
-    },
-    {
       "debut": "2026-12-03T07:00:00Z",
       "fin": "2026-12-03T09:00:00Z",
       "matiere": "Atelier Professionnel",
@@ -989,7 +965,7 @@
       "fin": "2026-12-17T09:00:00Z",
       "matiere": "Gestion des Risques de la PME",
       "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
-      "salle": "04- Salle SYMI",
+      "salle": "05- Salle SAMOS",
       "description": ""
     },
     {
@@ -997,7 +973,7 @@
       "fin": "2026-12-17T11:00:00Z",
       "matiere": "Atelier Professionnel",
       "titre": "BTS Gestion de la PME - Atelier Professionnel",
-      "salle": "04- Salle SYMI",
+      "salle": "05- Salle SAMOS",
       "description": ""
     },
     {
