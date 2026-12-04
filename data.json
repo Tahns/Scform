@@ -1,45 +1,7 @@
 {
-  "maj": "2026-12-03T15:54:00.765Z",
+  "maj": "2026-12-04T09:10:39.226Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
-    {
-      "jour": "Jeudi 3 décembre 2026",
-      "date": "2026-12-03",
-      "seances": [
-        {
-          "debut": "08:00",
-          "fin": "10:00",
-          "duree": "02h00",
-          "matiere": "Atelier Professionnel",
-          "prof": "Mme MALIET Valérie",
-          "salle": "04- Salle SYMI"
-        },
-        {
-          "debut": "10:00",
-          "fin": "12:00",
-          "duree": "02h00",
-          "matiere": "Analyse Financière",
-          "prof": "Mme DELRUE Aurélie",
-          "salle": "04- Salle SYMI"
-        },
-        {
-          "debut": "13:30",
-          "fin": "15:30",
-          "duree": "02h00",
-          "matiere": "Anglais",
-          "prof": "Mme SELLIEZ Helen",
-          "salle": "01- Salle SANTORIN"
-        },
-        {
-          "debut": "15:30",
-          "fin": "17:30",
-          "duree": "02h00",
-          "matiere": "2504-2509:C.G.E.",
-          "prof": "Mme TULLIER-MOYEN Peggy",
-          "salle": "09- Salle SKYROS"
-        }
-      ]
-    },
     {
       "jour": "Mercredi 9 décembre 2026",
       "date": "2026-12-09",
@@ -67,6 +29,44 @@
           "matiere": "Gestion des Risques de la PME",
           "prof": "M BORDICHINI Jean-Claude",
           "salle": "05- Salle SAMOS"
+        }
+      ]
+    },
+    {
+      "jour": "Jeudi 10 décembre 2026",
+      "date": "2026-12-10",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "10:00",
+          "duree": "02h00",
+          "matiere": "Anglais",
+          "prof": "Mme SELLIEZ Helen",
+          "salle": "01- Salle SANTORIN"
+        },
+        {
+          "debut": "10:00",
+          "fin": "12:00",
+          "duree": "02h00",
+          "matiere": "A1-Système d'Information",
+          "prof": "M BRISSE Thierry",
+          "salle": "01- Salle SANTORIN"
+        },
+        {
+          "debut": "13:30",
+          "fin": "15:30",
+          "duree": "02h00",
+          "matiere": "Analyse Financière",
+          "prof": "Mme DELRUE Aurélie",
+          "salle": "01- Salle SANTORIN"
+        },
+        {
+          "debut": "15:30",
+          "fin": "17:30",
+          "duree": "02h00",
+          "matiere": "A1-Système d'Information",
+          "prof": "M BRISSE Thierry",
+          "salle": "01- Salle SANTORIN"
         }
       ]
     }
@@ -840,38 +840,6 @@
     }
   ],
   "agenda": [
-    {
-      "debut": "2026-12-03T07:00:00Z",
-      "fin": "2026-12-03T09:00:00Z",
-      "matiere": "Atelier Professionnel",
-      "titre": "BTS Gestion de la PME - Atelier Professionnel",
-      "salle": "04- Salle SYMI",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-03T09:00:00Z",
-      "fin": "2026-12-03T11:00:00Z",
-      "matiere": "SFDPME Analyse Financière",
-      "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
-      "salle": "04- Salle SYMI",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-03T12:30:00Z",
-      "fin": "2026-12-03T14:30:00Z",
-      "matiere": "Anglais",
-      "titre": "BTS Gestion de la PME - Anglais",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-03T14:30:00Z",
-      "fin": "2026-12-03T16:30:00Z",
-      "matiere": "2504-2509: Culture Générale et Expression Ecrite",
-      "titre": "BTS Gestion de la PME - 2504-2509: Culture Générale et Expression Ecrite",
-      "salle": "02- Salle ITHAQUE",
-      "description": ""
-    },
     {
       "debut": "2026-12-09T07:00:00Z",
       "fin": "2026-12-09T09:00:00Z",
