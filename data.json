@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-04T09:10:39.226Z",
+  "maj": "2026-12-07T17:00:11.846Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -123,7 +123,23 @@
       "commentaire": ""
     }
   ],
-  "cahier": [],
+  "cahier": [
+    {
+      "date": "2026-12-14",
+      "moment": "",
+      "texte": "Atelier Professionnel"
+    },
+    {
+      "date": "2026-12-16",
+      "moment": "Matin",
+      "texte": "Atelier Professionnel\nprévu quizz enjeu le 16/12"
+    },
+    {
+      "date": "2026-12-17",
+      "moment": "Matin",
+      "texte": "Atelier Professionnel\n17/12 passage a l'oral en com écrite chacun son tour"
+    }
+  ],
   "bulletin": [
     {
       "periode": "SEMESTRE 3",
