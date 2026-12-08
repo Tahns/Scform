@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-07T17:00:11.846Z",
+  "maj": "2026-12-08T19:35:12.182Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -73,6 +73,26 @@
   ],
   "notes": [
     {
+      "note": 12,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E6-SFDPME-Orga et planif",
+      "devoir": "Ex dossier 2",
+      "date": "2026-12-08",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
+      "note": 7,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E6-SFDPME-Orga et planif",
+      "devoir": "Ex dossier 1",
+      "date": "2026-12-08",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
       "note": 16,
       "sur": 20,
       "coef": 3,
@@ -101,26 +121,6 @@
       "date": "2026-09-30",
       "type": "Devoir maison",
       "commentaire": ""
-    },
-    {
-      "note": 13,
-      "sur": 20,
-      "coef": 2,
-      "matiere": "E4-GRCF",
-      "devoir": "Oral",
-      "date": "2026-11-26",
-      "type": "Devoir surveillé",
-      "commentaire": ""
-    },
-    {
-      "note": 12,
-      "sur": 20,
-      "coef": 2,
-      "matiere": "E2-LVE-Anglais",
-      "devoir": "Video",
-      "date": "2026-11-23",
-      "type": "Devoir surveillé",
-      "commentaire": ""
     }
   ],
   "cahier": [
@@ -147,6 +147,30 @@
       "fin": "2026-12-24",
       "actuelle": true,
       "notes": [
+        {
+          "note": 7,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E6-SFDPME-Orga et planif",
+          "devoir": "Ex dossier 1",
+          "date": "2026-12-08",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 12,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E6-SFDPME-Orga et planif",
+          "devoir": "Ex dossier 2",
+          "date": "2026-12-08",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
         {
           "note": 9,
           "sur": 20,
