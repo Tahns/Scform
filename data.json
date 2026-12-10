@@ -1,37 +1,7 @@
 {
-  "maj": "2026-12-09T19:11:40.161Z",
+  "maj": "2026-12-10T08:18:23.740Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
-    {
-      "jour": "Mercredi 9 décembre 2026",
-      "date": "2026-12-09",
-      "seances": [
-        {
-          "debut": "08:00",
-          "fin": "10:00",
-          "duree": "02h00",
-          "matiere": "GRCF",
-          "prof": "M DONDAINE Jérôme",
-          "salle": "05- Salle SAMOS"
-        },
-        {
-          "debut": "10:00",
-          "fin": "12:00",
-          "duree": "02h00",
-          "matiere": "2504-2509: Eco Droit - CEJM",
-          "prof": "M DONDAINE Jérôme",
-          "salle": "09- Salle SKYROS"
-        },
-        {
-          "debut": "13:30",
-          "fin": "17:30",
-          "duree": "04h00",
-          "matiere": "Gestion des Risques de la PME",
-          "prof": "M BORDICHINI Jean-Claude",
-          "salle": "05- Salle SAMOS"
-        }
-      ]
-    },
     {
       "jour": "Jeudi 10 décembre 2026",
       "date": "2026-12-10",
@@ -67,6 +37,44 @@
           "matiere": "A1-Système d'Information",
           "prof": "M BRISSE Thierry",
           "salle": "01- Salle SANTORIN"
+        }
+      ]
+    },
+    {
+      "jour": "Mercredi 16 décembre 2026",
+      "date": "2026-12-16",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "10:00",
+          "duree": "02h00",
+          "matiere": "Atelier Professionnel",
+          "prof": "Mme MALIET Valérie",
+          "salle": "04- Salle SYMI"
+        },
+        {
+          "debut": "10:00",
+          "fin": "12:00",
+          "duree": "02h00",
+          "matiere": "2504-2509: Eco Droit - CEJM",
+          "prof": "M DONDAINE Jérôme",
+          "salle": "08- Salle HYDRA"
+        },
+        {
+          "debut": "13:30",
+          "fin": "15:30",
+          "duree": "02h00",
+          "matiere": "GRCF",
+          "prof": "M DONDAINE Jérôme",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "15:30",
+          "fin": "17:30",
+          "duree": "02h00",
+          "matiere": "2504-2509:CEJM - Management",
+          "prof": "Mme ROYE Priscilla",
+          "salle": "02- Salle ITHAQUE"
         }
       ]
     }
@@ -892,30 +900,6 @@
     }
   ],
   "agenda": [
-    {
-      "debut": "2026-12-09T07:00:00Z",
-      "fin": "2026-12-09T09:00:00Z",
-      "matiere": "Gestion des Relations Clients et Fournisseurs",
-      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
-      "salle": "05- Salle SAMOS",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-09T09:00:00Z",
-      "fin": "2026-12-09T11:00:00Z",
-      "matiere": "2504-2509: Eco Droit - CEJM",
-      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
-      "salle": "09- Salle SKYROS",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-09T12:30:00Z",
-      "fin": "2026-12-09T16:30:00Z",
-      "matiere": "Gestion des Risques de la PME",
-      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
-      "salle": "05- Salle SAMOS",
-      "description": ""
-    },
     {
       "debut": "2026-12-10T07:00:00Z",
       "fin": "2026-12-10T09:00:00Z",
