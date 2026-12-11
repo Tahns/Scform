@@ -1,45 +1,7 @@
 {
-  "maj": "2026-12-10T08:18:23.740Z",
+  "maj": "2026-12-11T02:39:00.593Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
-    {
-      "jour": "Jeudi 10 décembre 2026",
-      "date": "2026-12-10",
-      "seances": [
-        {
-          "debut": "08:00",
-          "fin": "10:00",
-          "duree": "02h00",
-          "matiere": "Anglais",
-          "prof": "Mme SELLIEZ Helen",
-          "salle": "01- Salle SANTORIN"
-        },
-        {
-          "debut": "10:00",
-          "fin": "12:00",
-          "duree": "02h00",
-          "matiere": "A1-Système d'Information",
-          "prof": "M BRISSE Thierry",
-          "salle": "01- Salle SANTORIN"
-        },
-        {
-          "debut": "13:30",
-          "fin": "15:30",
-          "duree": "02h00",
-          "matiere": "Analyse Financière",
-          "prof": "Mme DELRUE Aurélie",
-          "salle": "01- Salle SANTORIN"
-        },
-        {
-          "debut": "15:30",
-          "fin": "17:30",
-          "duree": "02h00",
-          "matiere": "A1-Système d'Information",
-          "prof": "M BRISSE Thierry",
-          "salle": "01- Salle SANTORIN"
-        }
-      ]
-    },
     {
       "jour": "Mercredi 16 décembre 2026",
       "date": "2026-12-16",
@@ -77,9 +39,57 @@
           "salle": "02- Salle ITHAQUE"
         }
       ]
+    },
+    {
+      "jour": "Jeudi 17 décembre 2026",
+      "date": "2026-12-17",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "10:00",
+          "duree": "02h00",
+          "matiere": "Gestion des Risques de la PME",
+          "prof": "M BORDICHINI Jean-Claude",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "10:00",
+          "fin": "12:00",
+          "duree": "02h00",
+          "matiere": "Atelier Professionnel",
+          "prof": "Mme MALIET Valérie",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "13:30",
+          "fin": "15:30",
+          "duree": "02h00",
+          "matiere": "Gestion des Risques de la PME",
+          "prof": "Mme MALIET Valérie, M BORDICHINI Jean-Claude",
+          "salle": "01- Salle SANTORIN"
+        },
+        {
+          "debut": "15:30",
+          "fin": "17:30",
+          "duree": "02h00",
+          "matiere": "Anglais",
+          "prof": "Mme SELLIEZ Helen",
+          "salle": "01- Salle SANTORIN"
+        }
+      ]
     }
   ],
   "notes": [
+    {
+      "note": 19.4,
+      "sur": 20,
+      "coef": 0.5,
+      "matiere": "E4-GRCF",
+      "devoir": "Budgets prévisionnels",
+      "date": "2026-12-10",
+      "type": "Devoir surprise",
+      "commentaire": "Evaluation formative Quiz"
+    },
     {
       "note": 8.9,
       "sur": 20,
@@ -119,16 +129,6 @@
       "date": "2026-12-02",
       "type": "Autre devoir",
       "commentaire": ""
-    },
-    {
-      "note": 9,
-      "sur": 20,
-      "coef": 1,
-      "matiere": "E51-GESTION DES RISQUES",
-      "devoir": "Cas Moulin",
-      "date": "2026-12-02",
-      "type": "Devoir surveillé",
-      "commentaire": ""
     }
   ],
   "cahier": [
@@ -155,6 +155,18 @@
       "fin": "2026-12-24",
       "actuelle": true,
       "notes": [
+        {
+          "note": 19.4,
+          "sur": 20,
+          "coef": 0.5,
+          "matiere": "E4-GRCF",
+          "devoir": "Budgets prévisionnels",
+          "date": "2026-12-10",
+          "type": "Devoir surprise",
+          "commentaire": "Evaluation formative Quiz",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
         {
           "note": 8.9,
           "sur": 20,
@@ -901,38 +913,6 @@
   ],
   "agenda": [
     {
-      "debut": "2026-12-10T07:00:00Z",
-      "fin": "2026-12-10T09:00:00Z",
-      "matiere": "Anglais",
-      "titre": "BTS Gestion de la PME - Anglais",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-10T09:00:00Z",
-      "fin": "2026-12-10T11:00:00Z",
-      "matiere": "A1-Système d'Information",
-      "titre": "BTS Gestion de la PME - A1-Système d'Information",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-10T12:30:00Z",
-      "fin": "2026-12-10T14:30:00Z",
-      "matiere": "SFDPME Analyse Financière",
-      "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-10T14:30:00Z",
-      "fin": "2026-12-10T16:30:00Z",
-      "matiere": "A1-Système d'Information",
-      "titre": "BTS Gestion de la PME - A1-Système d'Information",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
-    {
       "debut": "2026-12-16T07:00:00Z",
       "fin": "2026-12-16T09:00:00Z",
       "matiere": "Atelier Professionnel",
@@ -985,7 +965,7 @@
       "fin": "2026-12-17T14:30:00Z",
       "matiere": "Gestion des Risques de la PME",
       "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
-      "salle": "05- Salle SAMOS",
+      "salle": "01- Salle SANTORIN",
       "description": ""
     },
     {
@@ -993,7 +973,7 @@
       "fin": "2026-12-17T16:30:00Z",
       "matiere": "Anglais",
       "titre": "BTS Gestion de la PME - Anglais",
-      "salle": "05- Salle SAMOS",
+      "salle": "01- Salle SANTORIN",
       "description": ""
     },
     {
