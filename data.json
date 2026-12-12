@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-11T02:39:00.593Z",
+  "maj": "2026-12-12T20:45:39.695Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -81,6 +81,16 @@
   ],
   "notes": [
     {
+      "note": 15,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E3-CEJM",
+      "devoir": "Quiz",
+      "date": "2026-12-09",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
       "note": 19.4,
       "sur": 20,
       "coef": 0.5,
@@ -119,16 +129,6 @@
       "date": "2026-12-08",
       "type": "Devoir surveillé",
       "commentaire": ""
-    },
-    {
-      "note": 16,
-      "sur": 20,
-      "coef": 3,
-      "matiere": "E51-GESTION DES RISQUES",
-      "devoir": "Oral",
-      "date": "2026-12-02",
-      "type": "Autre devoir",
-      "commentaire": ""
     }
   ],
   "cahier": [
@@ -165,6 +165,18 @@
           "type": "Devoir surprise",
           "commentaire": "Evaluation formative Quiz",
           "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E3-CEJM",
+          "devoir": "Quiz",
+          "date": "2026-12-09",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
           "etat": ""
         },
         {
