@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-12T20:45:39.695Z",
+  "maj": "2026-12-14T22:40:15.085Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -81,52 +81,52 @@
   ],
   "notes": [
     {
+      "note": 16.5,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E1-CGE",
+      "devoir": "Mission découverte",
+      "date": "2026-09-24",
+      "type": "Devoir surveillé",
+      "commentaire": "Découverte du thème"
+    },
+    {
+      "note": 8,
+      "sur": 20,
+      "coef": 4,
+      "matiere": "E1-CGE",
+      "devoir": "BTS blanc",
+      "date": "2026-11-18",
+      "type": "Devoir surveillé",
+      "commentaire": "BTS blanc 1"
+    },
+    {
+      "note": 13,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E2-LVE-Anglais",
+      "devoir": "Bts Blanc",
+      "date": "2026-12-03",
+      "type": "Autre devoir",
+      "commentaire": ""
+    },
+    {
+      "note": 15,
+      "sur": 20,
+      "coef": 2,
+      "matiere": "E2-LVE-Anglais",
+      "devoir": "Bts Blanc",
+      "date": "2026-12-01",
+      "type": "Autre devoir",
+      "commentaire": ""
+    },
+    {
       "note": 15,
       "sur": 20,
       "coef": 1,
-      "matiere": "E3-CEJM",
-      "devoir": "Quiz",
-      "date": "2026-12-09",
-      "type": "Devoir surveillé",
-      "commentaire": ""
-    },
-    {
-      "note": 19.4,
-      "sur": 20,
-      "coef": 0.5,
       "matiere": "E4-GRCF",
-      "devoir": "Budgets prévisionnels",
-      "date": "2026-12-10",
-      "type": "Devoir surprise",
-      "commentaire": "Evaluation formative Quiz"
-    },
-    {
-      "note": 8.9,
-      "sur": 20,
-      "coef": 1,
-      "matiere": "E52-CGRH",
-      "devoir": "BTS BLANC",
-      "date": "2026-12-09",
-      "type": "Devoir surveillé",
-      "commentaire": "Ensemble encore trop juste. Léo doit fournir davantage de travail personnel et s’investir davantage en cours pour progresser et aborder sereinement l’examen."
-    },
-    {
-      "note": 12,
-      "sur": 20,
-      "coef": 2,
-      "matiere": "E6-SFDPME-Orga et planif",
-      "devoir": "Ex dossier 2",
-      "date": "2026-12-08",
-      "type": "Devoir surveillé",
-      "commentaire": ""
-    },
-    {
-      "note": 7,
-      "sur": 20,
-      "coef": 1,
-      "matiere": "E6-SFDPME-Orga et planif",
-      "devoir": "Ex dossier 1",
-      "date": "2026-12-08",
+      "devoir": "Choix fournisseur",
+      "date": "2026-10-12",
       "type": "Devoir surveillé",
       "commentaire": ""
     }
@@ -216,6 +216,18 @@
           "etat": ""
         },
         {
+          "note": 13,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Bts Blanc",
+          "date": "2026-12-03",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
           "note": 9,
           "sur": 20,
           "coef": 1,
@@ -234,6 +246,18 @@
           "matiere": "E51-GESTION DES RISQUES",
           "devoir": "Oral",
           "date": "2026-12-02",
+          "type": "Autre devoir",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 15,
+          "sur": 20,
+          "coef": 2,
+          "matiere": "E2-LVE-Anglais",
+          "devoir": "Bts Blanc",
+          "date": "2026-12-01",
           "type": "Autre devoir",
           "commentaire": "",
           "commentaireType": "",
@@ -276,6 +300,18 @@
           "etat": ""
         },
         {
+          "note": 8,
+          "sur": 20,
+          "coef": 4,
+          "matiere": "E1-CGE",
+          "devoir": "BTS blanc",
+          "date": "2026-11-18",
+          "type": "Devoir surveillé",
+          "commentaire": "BTS blanc 1",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
           "note": 14.8,
           "sur": 20,
           "coef": 1,
@@ -300,6 +336,18 @@
           "etat": ""
         },
         {
+          "note": 15,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E4-GRCF",
+          "devoir": "Choix fournisseur",
+          "date": "2026-10-12",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
           "note": 16.5,
           "sur": 20,
           "coef": 2,
@@ -309,6 +357,18 @@
           "type": "Devoir maison",
           "commentaire": "",
           "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 16.5,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E1-CGE",
+          "devoir": "Mission découverte",
+          "date": "2026-09-24",
+          "type": "Devoir surveillé",
+          "commentaire": "Découverte du thème",
+          "commentaireType": "Remarque",
           "etat": ""
         },
         {
