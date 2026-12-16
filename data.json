@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14T22:40:15.085Z",
+  "maj": "2026-12-16T15:59:03.801Z",
   "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
@@ -81,6 +81,26 @@
   ],
   "notes": [
     {
+      "note": 8,
+      "sur": 20,
+      "coef": 4,
+      "matiere": "E3-CEJM",
+      "devoir": "BTS Blanc",
+      "date": "2026-11-23",
+      "type": "Devoir surveillé",
+      "commentaire": ""
+    },
+    {
+      "note": 19,
+      "sur": 20,
+      "coef": 1,
+      "matiere": "E51-GESTION DES RISQUES",
+      "devoir": "GDR parties 1 et 2",
+      "date": "2026-12-04",
+      "type": "Devoir maison",
+      "commentaire": "Evaluation du dossier parties 1 et 2"
+    },
+    {
       "note": 16.5,
       "sur": 20,
       "coef": 1,
@@ -108,26 +128,6 @@
       "devoir": "Bts Blanc",
       "date": "2026-12-03",
       "type": "Autre devoir",
-      "commentaire": ""
-    },
-    {
-      "note": 15,
-      "sur": 20,
-      "coef": 2,
-      "matiere": "E2-LVE-Anglais",
-      "devoir": "Bts Blanc",
-      "date": "2026-12-01",
-      "type": "Autre devoir",
-      "commentaire": ""
-    },
-    {
-      "note": 15,
-      "sur": 20,
-      "coef": 1,
-      "matiere": "E4-GRCF",
-      "devoir": "Choix fournisseur",
-      "date": "2026-10-12",
-      "type": "Devoir surveillé",
       "commentaire": ""
     }
   ],
@@ -216,6 +216,18 @@
           "etat": ""
         },
         {
+          "note": 19,
+          "sur": 20,
+          "coef": 1,
+          "matiere": "E51-GESTION DES RISQUES",
+          "devoir": "GDR parties 1 et 2",
+          "date": "2026-12-04",
+          "type": "Devoir maison",
+          "commentaire": "Evaluation du dossier parties 1 et 2",
+          "commentaireType": "Remarque",
+          "etat": ""
+        },
+        {
           "note": 13,
           "sur": 20,
           "coef": 2,
@@ -293,6 +305,18 @@
           "coef": 2,
           "matiere": "E2-LVE-Anglais",
           "devoir": "Video",
+          "date": "2026-11-23",
+          "type": "Devoir surveillé",
+          "commentaire": "",
+          "commentaireType": "",
+          "etat": ""
+        },
+        {
+          "note": 8,
+          "sur": 20,
+          "coef": 4,
+          "matiere": "E3-CEJM",
+          "devoir": "BTS Blanc",
           "date": "2026-11-23",
           "type": "Devoir surveillé",
           "commentaire": "",
