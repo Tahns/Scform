@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-16T23:27:01.537Z",
-  "presence": "8h de présence Aucun retard Aucune absence",
+  "maj": "2026-12-17T11:41:38.854Z",
+  "presence": "8h de présence 1 retard (0h30) Aucune absence",
   "planning": [
     {
       "jour": "Jeudi 17 décembre 2026",
@@ -970,38 +970,6 @@
     }
   ],
   "agenda": [
-    {
-      "debut": "2026-12-16T07:00:00Z",
-      "fin": "2026-12-16T09:00:00Z",
-      "matiere": "Atelier Professionnel",
-      "titre": "BTS Gestion de la PME - Atelier Professionnel",
-      "salle": "04- Salle SYMI",
-      "description": "Séquence : \n1) Interro enjeux, \nTIRICI(Cours magistral)\n\nTravail à faire : \nprévu quizz enjeu le 16/12<br />\n\nRessource : \nTIRICI.png"
-    },
-    {
-      "debut": "2026-12-16T09:00:00Z",
-      "fin": "2026-12-16T11:00:00Z",
-      "matiere": "2504-2509: Eco Droit - CEJM",
-      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
-      "salle": "08- Salle HYDRA",
-      "description": "Séquence : \n1) (Cours magistral)"
-    },
-    {
-      "debut": "2026-12-16T12:30:00Z",
-      "fin": "2026-12-16T14:30:00Z",
-      "matiere": "Gestion des Relations Clients et Fournisseurs",
-      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
-      "salle": "05- Salle SAMOS",
-      "description": "Séquence : \n1) (Cours magistral)"
-    },
-    {
-      "debut": "2026-12-16T14:30:00Z",
-      "fin": "2026-12-16T16:30:00Z",
-      "matiere": "2504-2509:CEJM - Management",
-      "titre": "BTS Gestion de la PME - 2504-2509:CEJM - Management",
-      "salle": "02- Salle ITHAQUE",
-      "description": "Séquence : \n1) Correction Cas Altho(Cours magistral)\n\nRessource : \ncejm_SUJET ALTHO ( Chips)_2022.pdf\nGrille de compe tences Altho mai 2022.pdf\nCorrige  Altho 2022.pdf"
-    },
     {
       "debut": "2026-12-17T07:00:00Z",
       "fin": "2026-12-17T09:00:00Z",
