@@ -1,46 +1,7 @@
 {
-  "maj": "2026-12-17T11:41:38.854Z",
-  "presence": "8h de présence 1 retard (0h30) Aucune absence",
-  "planning": [
-    {
-      "jour": "Jeudi 17 décembre 2026",
-      "date": "2026-12-17",
-      "seances": [
-        {
-          "debut": "08:00",
-          "fin": "10:00",
-          "duree": "02h00",
-          "matiere": "Gestion des Risques de la PME",
-          "prof": "M BORDICHINI Jean-Claude",
-          "salle": "05- Salle SAMOS"
-        },
-        {
-          "debut": "10:00",
-          "fin": "12:00",
-          "duree": "02h00",
-          "matiere": "Atelier Professionnel",
-          "prof": "Mme MALIET Valérie",
-          "salle": "05- Salle SAMOS"
-        },
-        {
-          "debut": "13:30",
-          "fin": "15:30",
-          "duree": "02h00",
-          "matiere": "Gestion des Risques de la PME",
-          "prof": "Mme MALIET Valérie, M BORDICHINI Jean-Claude",
-          "salle": "01- Salle SANTORIN"
-        },
-        {
-          "debut": "15:30",
-          "fin": "17:30",
-          "duree": "02h00",
-          "matiere": "Anglais",
-          "prof": "Mme SELLIEZ Helen",
-          "salle": "01- Salle SANTORIN"
-        }
-      ]
-    }
-  ],
+  "maj": "2026-12-18T11:19:39.931Z",
+  "presence": null,
+  "planning": [],
   "notes": [
     {
       "note": 8,
@@ -970,38 +931,6 @@
     }
   ],
   "agenda": [
-    {
-      "debut": "2026-12-17T07:00:00Z",
-      "fin": "2026-12-17T09:00:00Z",
-      "matiere": "Gestion des Risques de la PME",
-      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
-      "salle": "05- Salle SAMOS",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-17T09:00:00Z",
-      "fin": "2026-12-17T11:00:00Z",
-      "matiere": "Atelier Professionnel",
-      "titre": "BTS Gestion de la PME - Atelier Professionnel",
-      "salle": "05- Salle SAMOS",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-17T12:30:00Z",
-      "fin": "2026-12-17T14:30:00Z",
-      "matiere": "Gestion des Risques de la PME",
-      "titre": "BTS Gestion de la PME - Gestion des Risques de la PME",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
-    {
-      "debut": "2026-12-17T14:30:00Z",
-      "fin": "2026-12-17T16:30:00Z",
-      "matiere": "Anglais",
-      "titre": "BTS Gestion de la PME - Anglais",
-      "salle": "01- Salle SANTORIN",
-      "description": ""
-    },
     {
       "debut": "2027-01-06T07:00:00Z",
       "fin": "2027-01-06T09:00:00Z",
