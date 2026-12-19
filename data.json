@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18T11:19:39.931Z",
+  "maj": "2026-12-19T10:46:45.473Z",
   "presence": null,
   "planning": [],
   "notes": [
@@ -942,17 +942,17 @@
     {
       "debut": "2027-01-06T09:00:00Z",
       "fin": "2027-01-06T11:00:00Z",
-      "matiere": "2504-2509: Eco Droit - CEJM",
-      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
-      "salle": "02- Salle ITHAQUE",
+      "matiere": "Gestion des Relations Clients et Fournisseurs",
+      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
+      "salle": "06- Salle CORFOU",
       "description": ""
     },
     {
       "debut": "2027-01-06T12:30:00Z",
       "fin": "2027-01-06T14:30:00Z",
-      "matiere": "Gestion des Relations Clients et Fournisseurs",
-      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
-      "salle": "08- Salle HYDRA",
+      "matiere": "SFDPME Analyse Financière",
+      "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
+      "salle": "05- Salle SAMOS",
       "description": ""
     },
     {
@@ -1062,17 +1062,17 @@
     {
       "debut": "2027-01-20T09:00:00Z",
       "fin": "2027-01-20T11:00:00Z",
-      "matiere": "2504-2509: Eco Droit - CEJM",
-      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
-      "salle": "02- Salle ITHAQUE",
+      "matiere": "Gestion des Relations Clients et Fournisseurs",
+      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
+      "salle": "08- Salle HYDRA",
       "description": ""
     },
     {
       "debut": "2027-01-20T12:30:00Z",
       "fin": "2027-01-20T14:30:00Z",
-      "matiere": "Gestion des Relations Clients et Fournisseurs",
-      "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
-      "salle": "08- Salle HYDRA",
+      "matiere": "2504-2509: Eco Droit - CEJM",
+      "titre": "BTS Gestion de la PME - 2504-2509: Eco Droit - CEJM",
+      "salle": "02- Salle ITHAQUE",
       "description": ""
     },
     {
@@ -1086,17 +1086,17 @@
     {
       "debut": "2027-01-21T07:00:00Z",
       "fin": "2027-01-21T09:00:00Z",
-      "matiere": "Anglais",
-      "titre": "BTS Gestion de la PME - Anglais",
-      "salle": "06- Salle CORFOU",
+      "matiere": "Atelier Professionnel",
+      "titre": "BTS Gestion de la PME - Atelier Professionnel",
+      "salle": "01- Salle SANTORIN",
       "description": ""
     },
     {
       "debut": "2027-01-21T09:00:00Z",
       "fin": "2027-01-21T11:00:00Z",
-      "matiere": "Atelier Professionnel",
-      "titre": "BTS Gestion de la PME - Atelier Professionnel",
-      "salle": "01- Salle SANTORIN",
+      "matiere": "Anglais",
+      "titre": "BTS Gestion de la PME - Anglais",
+      "salle": "06- Salle CORFOU",
       "description": ""
     },
     {
@@ -1110,8 +1110,8 @@
     {
       "debut": "2027-01-21T14:30:00Z",
       "fin": "2027-01-21T16:30:00Z",
-      "matiere": "SFDPME Analyse Financière",
-      "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
+      "matiere": "A1-Système d'Information",
+      "titre": "BTS Gestion de la PME - A1-Système d'Information",
       "salle": "02- Salle ITHAQUE",
       "description": ""
     },
