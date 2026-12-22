@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T12:59:42.364Z",
+  "maj": "2026-12-22T12:42:45.921Z",
   "presence": null,
   "planning": [],
   "notes": [
@@ -920,7 +920,7 @@
       "fin": "2027-01-06T09:00:00Z",
       "matiere": "Gestion des Ressources Humaines",
       "titre": "BTS Gestion de la PME - Gestion des Ressources Humaines",
-      "salle": "09- Salle SKYROS",
+      "salle": "04- Salle SYMI",
       "description": ""
     },
     {
@@ -928,7 +928,7 @@
       "fin": "2027-01-06T11:00:00Z",
       "matiere": "Gestion des Relations Clients et Fournisseurs",
       "titre": "BTS Gestion de la PME - Gestion des Relations Clients et Fournisseurs",
-      "salle": "06- Salle CORFOU",
+      "salle": "04- Salle SYMI",
       "description": ""
     },
     {
@@ -936,7 +936,7 @@
       "fin": "2027-01-06T14:30:00Z",
       "matiere": "SFDPME Analyse Financière",
       "titre": "BTS Gestion de la PME - SFDPME Analyse Financière",
-      "salle": "05- Salle SAMOS",
+      "salle": "04- Salle SYMI",
       "description": ""
     },
     {
@@ -944,7 +944,7 @@
       "fin": "2027-01-06T16:30:00Z",
       "matiere": "Atelier Professionnel",
       "titre": "BTS Gestion de la PME - Atelier Professionnel",
-      "salle": "01- Salle SANTORIN",
+      "salle": "04- Salle SYMI",
       "description": ""
     },
     {
@@ -952,7 +952,7 @@
       "fin": "2027-01-07T09:00:00Z",
       "matiere": "Gestion des Ressources Humaines",
       "titre": "BTS Gestion de la PME - Gestion des Ressources Humaines",
-      "salle": "09- Salle SKYROS",
+      "salle": "05- Salle SAMOS",
       "description": ""
     },
     {
@@ -968,7 +968,7 @@
       "fin": "2027-01-07T14:30:00Z",
       "matiere": "2504-2509: Culture Générale et Expression Ecrite",
       "titre": "BTS Gestion de la PME - 2504-2509: Culture Générale et Expression Ecrite",
-      "salle": "02- Salle ITHAQUE",
+      "salle": "08- Salle HYDRA",
       "description": ""
     },
     {
@@ -976,7 +976,7 @@
       "fin": "2027-01-07T16:30:00Z",
       "matiere": "Anglais",
       "titre": "BTS Gestion de la PME - Anglais",
-      "salle": "02- Salle ITHAQUE",
+      "salle": "07- Salle CEPHALONIE",
       "description": ""
     },
     {
