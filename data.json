@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-31T13:07:14.857Z",
-  "presence": "8h de présence Aucun retard Aucune absence",
+  "maj": "2027-01-01T13:40:24.820Z",
+  "presence": "16h de présence Aucun retard Aucune absence",
   "planning": [
     {
       "jour": "Mercredi 6 janvier 2027",
@@ -37,6 +37,44 @@
           "matiere": "Atelier Professionnel",
           "prof": "Mme MALIET Valérie",
           "salle": "04- Salle SYMI"
+        }
+      ]
+    },
+    {
+      "jour": "Jeudi 7 janvier 2027",
+      "date": "2027-01-07",
+      "seances": [
+        {
+          "debut": "08:00",
+          "fin": "10:00",
+          "duree": "02h00",
+          "matiere": "Gestion des Ressources Humaines",
+          "prof": "Mme LECERF Sophie",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "10:00",
+          "fin": "12:00",
+          "duree": "02h00",
+          "matiere": "Analyse Financière",
+          "prof": "Mme DELRUE Aurélie",
+          "salle": "05- Salle SAMOS"
+        },
+        {
+          "debut": "13:30",
+          "fin": "15:30",
+          "duree": "02h00",
+          "matiere": "2504-2509:C.G.E.",
+          "prof": "Mme TULLIER-MOYEN Peggy",
+          "salle": "08- Salle HYDRA"
+        },
+        {
+          "debut": "15:30",
+          "fin": "17:30",
+          "duree": "02h00",
+          "matiere": "Anglais",
+          "prof": "Mme SELLIEZ Helen",
+          "salle": "07- Salle CEPHALONIE"
         }
       ]
     }
